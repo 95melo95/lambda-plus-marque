@@ -1,0 +1,11 @@
+:root {
+  --ambre-primaire: #E8930C;
+  --ambre-survol:   #C97407;
+  --ambre-doux:     #FCE9C8;
+  --ivoire-fond:    #FFFBF2;
+  --ivoire-surface: #F6EEE1;
+  --encre:          #2B2118;
+  --encre-doux:     #6B5D4F;
+  --succes:         #3E7C4F;
+  --erreur:         #B3402A;
+}

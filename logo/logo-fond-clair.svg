@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220">
+  <rect width="240" height="220" fill="#FFFBF2"/>
+  <g stroke-linecap="round" fill="none">
+    <path d="M 98 40 L 62 140" stroke="#E8930C" stroke-width="16"/>
+    <path d="M 98 40 L 138 140" stroke="#E8930C" stroke-width="16"/>
+    <path d="M 104 92 L 164 92" stroke="#2B2118" stroke-width="14"/>
+  </g>
+  <text x="120" y="192" text-anchor="middle" font-family="Poppins, 'Segoe UI', sans-serif"
+        font-size="34" font-weight="600" fill="#2B2118">lambda<tspan fill="#E8930C">+</tspan></text>
+</svg>
